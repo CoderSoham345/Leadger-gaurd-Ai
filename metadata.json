@@ -1,0 +1,7 @@
+{
+  "name": "LedgerGuard AI",
+  "description": "Autonomous AP Invoice & Budget Controller with deterministic policy enforcement and HITL approval workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
